@@ -20,6 +20,13 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
+    },
+    {
+      "id": "thai-poosam",
+      "title": "Thai Poosam offer",
+      "text": "12% off on all sarees",
+      "discount_percent": 12,
+      "valid_until": "2027-01-20"
     }
   ]
 }
