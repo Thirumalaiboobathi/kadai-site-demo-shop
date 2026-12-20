@@ -1,9 +1,10 @@
+/* Selvi Silks palette: kumkum maroon, temple gold (zari), sandal cream. Everything else is derived from these seven. */
 :root {
-  --brand: #7a1f3d;
+  --brand: #8a1538;
   --brand-text: #ffffff;
-  --bg: #fffaf5;
+  --bg: #fff5e6;
   --card: #ffffff;
-  --text: #2b1b1f;
-  --muted: #7b6a6e;
-  --accent: #c9972b;
+  --text: #2d1a17;
+  --muted: #6b5348;
+  --accent: #c8921a;
 }

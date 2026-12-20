@@ -1,12 +1,88 @@
 {
   "products": [
-    { "id": "kanchi-maroon", "name": "Kanchipuram silk saree", "price_inr": 7800, "color": "maroon", "category": "silk" },
-    { "id": "arani-green", "name": "Arani silk saree", "price_inr": 4200, "color": "green", "category": "silk" },
-    { "id": "soft-silk-pink", "name": "Soft silk saree", "price_inr": 3400, "color": "pink", "category": "silk" },
-    { "id": "sungudi-blue", "name": "Madurai Sungudi cotton saree", "price_inr": 1250, "color": "blue", "category": "cotton" },
-    { "id": "chettinad-yellow", "name": "Chettinad cotton saree", "price_inr": 1650, "color": "yellow", "category": "cotton" },
-    { "id": "kovai-white", "name": "Kovai cotton saree", "price_inr": 1450, "color": "white", "category": "cotton" },
-    { "id": "kids-pavadai", "name": "Girls pattu pavadai set", "price_inr": 1950, "color": "red", "category": "kids" },
-    { "id": "cotton-dhoti", "name": "Cotton veshti", "price_inr": 650, "color": "white", "category": "men" }
+    {
+      "id": "kanchi-maroon",
+      "name": "Kanchipuram silk saree",
+      "price_inr": 7800,
+      "color": "maroon",
+      "category": "silk"
+    },
+    {
+      "id": "arani-green",
+      "name": "Arani silk saree",
+      "price_inr": 4200,
+      "color": "green",
+      "category": "silk"
+    },
+    {
+      "id": "soft-silk-pink",
+      "name": "Soft silk saree",
+      "price_inr": 3400,
+      "color": "pink",
+      "category": "silk"
+    },
+    {
+      "id": "sungudi-blue",
+      "name": "Madurai Sungudi cotton saree",
+      "price_inr": 1250,
+      "color": "blue",
+      "category": "cotton"
+    },
+    {
+      "id": "chettinad-yellow",
+      "name": "Chettinad cotton saree",
+      "price_inr": 1650,
+      "color": "yellow",
+      "category": "cotton"
+    },
+    {
+      "id": "kovai-white",
+      "name": "Kovai cotton saree",
+      "price_inr": 1450,
+      "color": "white",
+      "category": "cotton"
+    },
+    {
+      "id": "kids-pavadai",
+      "name": "Girls pattu pavadai set",
+      "price_inr": 1950,
+      "color": "red",
+      "category": "kids"
+    },
+    {
+      "id": "cotton-dhoti",
+      "name": "Cotton veshti",
+      "price_inr": 650,
+      "color": "white",
+      "category": "men"
+    },
+    {
+      "id": "mysore-silk-purple",
+      "name": "Mysore crepe silk saree",
+      "price_inr": 5600,
+      "color": "purple",
+      "category": "silk"
+    },
+    {
+      "id": "cotton-orange",
+      "name": "Kalyani cotton saree",
+      "price_inr": 1350,
+      "color": "orange",
+      "category": "cotton"
+    },
+    {
+      "id": "kids-pavadai-pink",
+      "name": "Girls silk pavadai set",
+      "price_inr": 2250,
+      "color": "pink",
+      "category": "kids"
+    },
+    {
+      "id": "veshti-gold",
+      "name": "Silk veshti with zari border",
+      "price_inr": 2400,
+      "color": "yellow",
+      "category": "men"
+    }
   ]
 }
