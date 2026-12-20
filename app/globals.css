@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, "Noto Sans Tamil", sans-serif; line-height: 1.5; }
+header.hero { background: var(--brand); color: var(--brand-text); padding: 28px 16px; text-align: center; }
+header.hero h1 { margin: 0 0 4px; font-size: 1.9rem; }
+header.hero p { margin: 0; opacity: .9; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+h2 { color: var(--brand); margin: 28px 0 12px; }
+.offers { display: grid; gap: 10px; }
+.offer { background: var(--card); border-left: 6px solid var(--accent); border-radius: 8px; padding: 12px 14px; box-shadow: 0 1px 3px #0001; }
+.offer b { display: block; }
+.offer small { color: var(--muted); }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+.card { background: var(--card); border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px #0001; }
+.swatch { height: 90px; }
+.card div.body { padding: 10px; }
+.card .name { font-weight: 600; font-size: .95rem; }
+.card .price { color: var(--brand); font-weight: 700; margin-top: 4px; }
+.card .cat { color: var(--muted); font-size: .8rem; text-transform: capitalize; }
+footer { margin-top: 32px; padding: 20px 16px; background: var(--card); text-align: center; color: var(--muted); }
+footer a { color: var(--brand); font-weight: 600; }
