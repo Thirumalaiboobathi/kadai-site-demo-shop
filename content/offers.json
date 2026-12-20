@@ -1,6 +1,7 @@
 {
   "offers": [
     { "id": "welcome", "title": "Welcome offer", "text": "10% off on your first saree", "discount_percent": 10, "valid_until": null },
-    { "id": "pongal-silk", "title": "Pongal silk festival", "text": "15% off on all Kanchipuram and Arani silk sarees", "discount_percent": 15, "valid_until": "2027-01-17" }
+    { "id": "pongal-silk", "title": "Pongal silk festival", "text": "15% off on all Kanchipuram and Arani silk sarees", "discount_percent": 15, "valid_until": "2027-01-17" },
+    { "id": "pongal-sale", "title": "Pongal sale", "text": "10% off on all sarees", "discount_percent": 10, "valid_until": "2027-01-20" }
   ]
 }
