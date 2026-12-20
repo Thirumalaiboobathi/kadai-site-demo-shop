@@ -20,6 +20,13 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
+    },
+    {
+      "id": "aadiperukku-offer",
+      "title": "Aadiperukku offer",
+      "text": "12% off on cotton sarees",
+      "discount_percent": 12,
+      "valid_until": "2027-02-10"
     }
   ]
 }
