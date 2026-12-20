@@ -6,16 +6,11 @@ a { color: var(--brand); }
 [lang="ta"] { font-family: "Noto Sans Tamil", "Nirmala UI", "Latha", system-ui, sans-serif; }
 
 /* zari (gold) border band, a woven look made with a gradient */
-.zari { height: 12px; background:
-  linear-gradient(135deg, var(--accent) 25%, transparent 25%) -6px 0 / 12px 12px,
-  linear-gradient(225deg, var(--accent) 25%, transparent 25%) -6px 0 / 12px 12px,
-  linear-gradient(315deg, var(--accent) 25%, transparent 25%) 0 0 / 12px 12px,
-  linear-gradient(45deg, var(--accent) 25%, transparent 25%) 0 0 / 12px 12px,
-  color-mix(in srgb, var(--brand) 70%, black); }
+.zari { height: 12px; background: #5a0f27 url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'><rect width='24' height='12' fill='%235a0f27'/><path d='M12 1 19 6 12 11 5 6Z' fill='%23c8921a'/></svg>") repeat-x 0 0 / 24px 12px; }
 
 header.hero { background:
   radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--accent) 35%, transparent) 0, transparent 45%),
-  repeating-linear-gradient(45deg, transparent 0 14px, #ffffff10 14px 15px),
+  url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><path d='M20 6 34 20 20 34 6 20Z' fill='none' stroke='white' stroke-opacity='.07' stroke-width='1.5'/></svg>") 0 0 / 40px 40px,
   linear-gradient(160deg, var(--brand), color-mix(in srgb, var(--brand) 60%, black)); color: var(--brand-text); text-align: center; }
 .hero-in { padding: 26px 16px 22px; max-width: 720px; margin: 0 auto; }
 .kicker { margin: 0; font-size: .85rem; letter-spacing: .04em; color: color-mix(in srgb, var(--accent) 55%, white); }
