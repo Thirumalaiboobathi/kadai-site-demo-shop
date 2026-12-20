@@ -20,6 +20,13 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
+    },
+    {
+      "id": "valentine-offer",
+      "title": "Valentine offer",
+      "text": "10% off on cotton sarees",
+      "discount_percent": 10,
+      "valid_until": "2027-02-14"
     }
   ]
 }
