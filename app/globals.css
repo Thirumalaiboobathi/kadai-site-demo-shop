@@ -3,7 +3,7 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Tamil", "Nirmala UI", sans-serif; line-height: 1.5; padding-bottom: 64px; }
 a { color: var(--brand); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-[lang="ta"] { font-family: "Noto Sans Tamil", "Nirmala UI", "Latha", system-ui, sans-serif; }
+[lang="ta"] { font-family: "Nirmala UI", "Noto Sans Tamil", sans-serif; }
 
 /* zari (gold) border band, a woven look made with a gradient */
 .zari { height: 12px; background: #5a0f27 url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'><rect width='24' height='12' fill='%235a0f27'/><path d='M12 1 19 6 12 11 5 6Z' fill='%23c8921a'/></svg>") repeat-x 0 0 / 24px 12px; }
@@ -36,8 +36,8 @@ h2 { color: var(--brand); margin: 26px 0 12px; font-size: 1.35rem; }
 h2 [lang="ta"] { font-weight: 600; opacity: .9; }
 h3 { margin: 0; }
 
-.offer { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--bg)); border-left: 6px solid var(--accent); border-radius: 12px; padding: 12px 14px; box-shadow: 0 1px 4px #0001; }
-.offer.big { background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 22%, white), var(--card)); border-left-width: 10px; padding: 16px; box-shadow: 0 3px 10px #0002; }
+.offer { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--bg)); border-left: 6px solid var(--accent); border-radius: 12px; padding: 12px 14px; box-shadow: 0 1px 0 #0002; }
+.offer.big { background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 22%, white), var(--card)); border-left-width: 10px; padding: 16px; box-shadow: 0 2px 0 #0003; }
 .offer.big h3 { font-size: 1.3rem; color: var(--brand); }
 .offer.big .pct { width: 88px; height: 88px; font-size: 1.1rem; }
 .offer.big .pct b { font-size: 1.9rem; }
@@ -51,7 +51,7 @@ h3 { margin: 0; }
 
 .grid { display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 700px) { .grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
-.card { background: var(--card); border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px #0001; border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--bg)); }
+.card { background: var(--card); border-radius: 12px; overflow: hidden; box-shadow: 0 1px 0 #0002; content-visibility: auto; contain-intrinsic-size: auto 210px; border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--bg)); }
 .art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 11; }
 .card .body { padding: 10px 12px 12px; }
 .card .name { font-weight: 700; font-size: .95rem; line-height: 1.3; }
@@ -66,7 +66,7 @@ h3 { margin: 0; }
 footer { margin-top: 28px; text-align: center; color: var(--muted); background: var(--card); }
 footer p { margin: 0; padding: 16px; font-size: .9rem; }
 
-.dock { position: fixed; left: 0; right: 0; bottom: 0; display: flex; background: var(--card); border-top: 3px solid var(--accent); box-shadow: 0 -2px 8px #0002; z-index: 5; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; display: flex; background: var(--card); border-top: 3px solid var(--accent); box-shadow: 0 -2px 0 #0002; z-index: 5; }
 .dock a { flex: 1; text-align: center; padding: 14px 4px; font-weight: 800; text-decoration: none; color: var(--brand); min-height: 48px; }
 .dock a + a { border-left: 1px solid #0001; }
 @media (min-width: 700px) { .dock { display: none; } body { padding-bottom: 0; } }
