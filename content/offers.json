@@ -20,6 +20,13 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
+    },
+    {
+      "id": "karthigai-deepam",
+      "title": "Karthigai deepam offer",
+      "text": "8% off on all sarees",
+      "discount_percent": 8,
+      "valid_until": "2027-02-12"
     }
   ]
 }
