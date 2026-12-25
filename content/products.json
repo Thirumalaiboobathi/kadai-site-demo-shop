@@ -83,6 +83,13 @@
       "price_inr": 2400,
       "color": "yellow",
       "category": "men"
+    },
+    {
+      "id": "puthu-green",
+      "name": "Puthu saree",
+      "price_inr": 2500,
+      "color": "green",
+      "category": "silk"
     }
   ]
 }
