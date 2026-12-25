@@ -20,6 +20,13 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
+    },
+    {
+      "id": "margazhi-special",
+      "title": "Margazhi special offer",
+      "text": "25% off on cotton sarees",
+      "discount_percent": 25,
+      "valid_until": "2027-01-15"
     }
   ]
 }
