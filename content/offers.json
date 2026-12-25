@@ -20,13 +20,6 @@
       "text": "10% off on Kanchipuram bridal sarees, free blouse stitching",
       "discount_percent": 10,
       "valid_until": "2027-02-28"
-    },
-    {
-      "id": "pongal-offer-2026",
-      "title": "Pongal offer",
-      "text": "20% off on silk sarees",
-      "discount_percent": 20,
-      "valid_until": "2027-01-17"
     }
   ]
 }
